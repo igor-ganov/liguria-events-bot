@@ -920,7 +920,7 @@ const pushDigests = async (env: Env, nowMs: number, hour: number): Promise<unkno
             sub.endpoint,
             JSON.parse(key),
             env.VAPID_PUBLIC_KEY ?? '',
-            `mailto:${env.PUSH_CONTACT ?? 'hello@dovego.it'}`,
+            `mailto:${env.PUSH_CONTACT ?? 'hello@lumlark.com'}`,
             nowMs,
           ).catch(() => 0);
           await Promise.all([status].filter((code) => DEAD.has(code)).map(() => dropSubscription(env.EVENTS, sub.endpoint)));
