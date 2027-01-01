@@ -23,7 +23,7 @@ import { readEventRecord, readIndex, writeEventRecord, writeIndex } from './stor
 import type { KvLike } from './store.ts';
 
 const ENDPOINT = 'https://nominatim.openstreetmap.org/search';
-const USER_AGENT = 'dovego.it events bot (contact: hello@lumlark.com)';
+const USER_AGENT = 'dovego.it events bot (contact: public@lumlark.com)';
 
 /** Nominatim's usage policy: at most one request a second from one client. */
 const RATE_MS = 1100;
